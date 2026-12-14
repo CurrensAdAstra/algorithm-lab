@@ -104,5 +104,14 @@
    "a": "최대 2번이다. Case 1(삼촌이 RED)은 재채색만 하고 조부모로 올라가며, 회전이 필요한 Case 2는 즉시 Case 3으로 이어지고 Case 3의 회전 뒤에는 부모가 BLACK이 되어 while 루프가 종료된다."
   }
  ],
- "exercise": "충돌하는 키를 같은 테이블에 넣으며 적재율별 탐사 횟수를 기록하라. 관찰 결과를 설명할 충돌 예시를 하나 추적하라."
+ "exercise": "충돌하는 키를 같은 테이블에 넣으며 적재율별 탐사 횟수를 기록하라. 관찰 결과를 설명할 충돌 예시를 하나 추적하라.",
+ "story": {
+  "people": "레오니다스 기바스와 로버트 세지윅",
+  "title": "균형 트리의 표기를 두 색으로 바꾸다",
+  "body": "기바스와 세지윅은 1978년 논문에서 여러 균형 트리 알고리즘을 한 틀에서 다루기 위해 두 색을 쓰는 표현을 제시했다. 색으로 트리의 지역적인 구조를 표시하니 삽입 뒤 어떤 색을 바꾸고 어디에서 회전할지 공통된 규칙으로 설명할 수 있었다. 실습에서는 빨강과 검정이 단순한 꾸밈이 아니라 경로와 균형을 확인할 정보임을 볼 수 있다.",
+  "source": {
+   "label": "Guibas·Sedgewick, A Dichromatic Framework for Balanced Trees, 1978",
+   "url": "https://sedgewick.io/wp-content/themes/sedgewick/papers/1978Dichromatic.pdf"
+  }
+ }
 }

@@ -49,5 +49,14 @@
    "a": "자식 링크를 다 바꾼 뒤 아래로 내려간 노드부터 크기를 다시 계산하고 새 부모를 계산한다."
   }
  ],
- "exercise": "오른쪽 자식을 분할하는 예제와 t=3인 예제를 각각 만들고 키 순서 및 분할 후 점유율을 검증하라."
+ "exercise": "오른쪽 자식을 분할하는 예제와 t=3인 예제를 각각 만들고 키 순서 및 분할 후 점유율을 검증하라.",
+ "story": {
+  "people": "루돌프 바이어와 에드워드 매크라이트",
+  "title": "디스크 인덱스에서 입출력 횟수를 줄이다",
+  "body": "바이어와 매크라이트는 정렬된 인덱스가 커져 보조 저장장치에 들어가야 하는 상황을 연구했다. 이들이 발표한 B-트리는 한 노드에 여러 키를 둬 탐색할 때 거치는 페이지 수를 줄이는 설계다. 실습의 리프 분할은 키가 늘어나도 정렬 순서와 노드 용량 조건을 지키는 동작을 보여 준다.",
+  "source": {
+   "label": "Bayer·McCreight, Organization and Maintenance of Large Ordered Indexes, 1972",
+   "url": "https://rtheunissen.github.io/bst/docs/references/1972_bayer_mccreight.pdf"
+  }
+ }
 }

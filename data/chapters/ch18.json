@@ -51,5 +51,14 @@
    "a": "작업량은 총 연산 수를, 깊이는 프로세서가 충분해도 남는 의존성 비용을 나타낸다."
   }
  ],
- "exercise": "캐시 크기를 1, 2, 3으로 바꿔 미스 수를 표로 그리고, 차이가 가장 큰 요청열을 하나 더 설계하라."
+ "exercise": "캐시 크기를 1, 2, 3으로 바꿔 미스 수를 표로 그리고, 차이가 가장 큰 요청열을 하나 더 설계하라.",
+ "story": {
+  "people": "라슬로 벌러디",
+  "title": "미래를 아는 캐시를 비교 기준으로 만들다",
+  "body": "벌러디는 1966년 가상 메모리에서 어떤 페이지를 내보낼지 여러 규칙을 비교했다. 앞으로의 참조 순서를 이미 안다면 다음 사용이 가장 먼 페이지를 내보내는 전략을 기준으로 삼을 수 있다. 이번 실습에서 이 기준과 과거 정보만 쓰는 LRU에 동일한 요청열을 주어 미스 횟수를 비교한다.",
+  "source": {
+   "label": "László A. Bélády, A Study of Replacement Algorithms for a Virtual-Storage Computer, 1966",
+   "url": "https://users.informatik.uni-halle.de/~hinnebur/Lehre/Web_DBIIb/uebung3_belady_opt_buffer.pdf"
+  }
+ }
 }

@@ -822,3 +822,12 @@ pre.code.excerpt .ln::before { counter-increment: none; content: attr(data-n); }
 @media (max-width: 800px) {
   .example-detail-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
+
+.person-story {
+  border-inline-start: 4px solid var(--accent);
+  margin-block: 0 22px;
+}
+.person-story h2 { margin: 3px 0 8px; }
+.person-story p { margin: 8px 0; }
+.person-story .story-person { font-weight: 700; }
+.person-story .story-source { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }

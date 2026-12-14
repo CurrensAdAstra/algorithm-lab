@@ -244,6 +244,17 @@ function renderExample(c, index) {
     </section>`;
 }
 
+function renderStory(story) {
+  const { title, people, body, source } = story;
+  return `    <aside class="notes narrow person-story" aria-labelledby="story-title">
+      <p class="eyebrow">알고리즘을 만든 사람들</p>
+      <h2 id="story-title">${esc(title)}</h2>
+      <p class="story-person">${esc(people)}</p>
+      <p>${esc(body)}</p>
+      <p class="story-source"><a href="${esc(source.url)}">${esc(source.label)}</a></p>
+    </aside>`;
+}
+
 let pageCount = 0;
 for (let i = 0; i < chapters.length; i += 1) {
   const c = chapters[i];
@@ -300,6 +311,7 @@ ${pages
     .join("\n");
   const overviewHtml = `${pageHead(c, `${c.week}주차 ${c.title}`)}
 ${head(0, `${c.week}주차 · ${esc(c.part)} · CLRS 4판 ${esc(c.clrs)}`, c.title, c.short)}
+${renderStory(c.story)}
     <article class="notes narrow">
       <h2>실험 단계</h2>
       <p>각 단계에서 입력과 결과를 그림으로 살펴보고 해당 노트북 셀을 실행한다.</p>
