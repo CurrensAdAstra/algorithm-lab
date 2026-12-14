@@ -228,7 +228,7 @@ ${renderTopbar(c)}
 function renderExample(c, index) {
   const number = index + 1;
   const { input, process, result, diagram } = c.steps[index].explanation;
-  return `    <section class="notes example-detail" aria-labelledby="example-title">
+  return `    <section class="notes example-detail" id="example-explanation" aria-labelledby="example-title">
       <h2 id="example-title">예제 해설</h2>
       <div class="example-detail-grid">
         <dl>
@@ -325,13 +325,13 @@ ${stepList}
     const r = ranges[k];
     const stepHtml = `${pageHead(c, `${c.week}주차 ${k + 1}단계 ${s.label}`)}
 ${head(k + 1, `${c.week}주차 · ${k + 1}단계 / ${c.steps.length}단계 · ${esc(c.title)}`, s.label, s.desc)}
-${renderExample(c, k)}
     <main>
       <section class="machine">
         <div class="toolbar">
           <button id="nb-run-all" type="button">▶ 이 단계 실행</button>
           <button id="nb-restart" type="button">↻ 커널 다시 시작</button>
           <span id="status" role="status" data-state="">노트북을 불러오는 중…</span>
+          <a href="#example-explanation">예제 해설과 그림 ↓</a>
           <nav class="pager step-jump" aria-label="단계 이동"><a href="${pages[k].href}">← ${pages[k].name}</a> <a href="${pages[k + 2].href}">${pages[k + 2].name} →</a></nav>
         </div>
         <div class="term-window">
@@ -344,6 +344,7 @@ ${renderExample(c, k)}
         </div>
       </section>
     </main>
+${renderExample(c, k)}
     ${footNav(k + 1)}
   </div>
 

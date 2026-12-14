@@ -104,7 +104,26 @@
       <div class="lead"><p>최소 힙으로 CLRS 15.3 허프만 트리를 구성하고, 접두어 자유 성질과 비트 수 절감(300k -&gt; 224k, 25.3%)을 확인한다.</p></div>
     </header>
 
-    <section class="notes example-detail" aria-labelledby="example-title">
+    <main>
+      <section class="machine">
+        <div class="toolbar">
+          <button id="nb-run-all" type="button">▶ 이 단계 실행</button>
+          <button id="nb-restart" type="button">↻ 커널 다시 시작</button>
+          <span id="status" role="status" data-state="">노트북을 불러오는 중…</span>
+          <a href="#example-explanation">예제 해설과 그림 ↓</a>
+          <nav class="pager step-jump" aria-label="단계 이동"><a href="ch08-1.html">← 1단계</a> <a href="ch08-3.html">3단계 →</a></nav>
+        </div>
+        <div class="term-window">
+          <div class="term-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>ch08/greedy_huffman.ipynb · 2단계 · JupyterLite — 내 브라우저 안에서 실행된다</span></div>
+          <iframe id="nb" class="nb-frame" src="notebooks/lab/index.html?path=ch08%2Fgreedy_huffman.ipynb" data-first="3" data-run-end="4" data-last="4" data-total="12" title="노트북 — 셀 3 · 허프만 트리 구성 및 부호표 생성"></iframe>
+        </div>
+        <div class="hint">
+          <p><strong>▶ 이 단계 실행</strong>은 앞 단계의 코드를 보이지 않게 먼저 실행한 뒤 이 단계를 실행한다. 앞 단계에서 고친 코드도 그대로 쓰인다. 셀을 직접 고친 뒤 <code>Shift+Enter</code>로 실행해도 된다. 첫 실행 때는 파이썬 실행 환경(Pyodide)을 내려받아 시간이 더 걸린다. 고친 노트북은 자기 브라우저 저장소에만 남는다.</p>
+          <p id="step-note" hidden>노트북의 셀 개수가 원본과 달라 이 단계만 따로 보여 줄 수 없다. 노트북 전체를 보여 주며, ▶ 는 모든 셀을 실행한다.</p>
+        </div>
+      </section>
+    </main>
+    <section class="notes example-detail" id="example-explanation" aria-labelledby="example-title">
       <h2 id="example-title">예제 해설</h2>
       <div class="example-detail-grid">
         <dl>
@@ -118,24 +137,6 @@
         </figure>
       </div>
     </section>
-    <main>
-      <section class="machine">
-        <div class="toolbar">
-          <button id="nb-run-all" type="button">▶ 이 단계 실행</button>
-          <button id="nb-restart" type="button">↻ 커널 다시 시작</button>
-          <span id="status" role="status" data-state="">노트북을 불러오는 중…</span>
-          <nav class="pager step-jump" aria-label="단계 이동"><a href="ch08-1.html">← 1단계</a> <a href="ch08-3.html">3단계 →</a></nav>
-        </div>
-        <div class="term-window">
-          <div class="term-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span>ch08/greedy_huffman.ipynb · 2단계 · JupyterLite — 내 브라우저 안에서 실행된다</span></div>
-          <iframe id="nb" class="nb-frame" src="notebooks/lab/index.html?path=ch08%2Fgreedy_huffman.ipynb" data-first="3" data-run-end="4" data-last="4" data-total="12" title="노트북 — 셀 3 · 허프만 트리 구성 및 부호표 생성"></iframe>
-        </div>
-        <div class="hint">
-          <p><strong>▶ 이 단계 실행</strong>은 앞 단계의 코드를 보이지 않게 먼저 실행한 뒤 이 단계를 실행한다. 앞 단계에서 고친 코드도 그대로 쓰인다. 셀을 직접 고친 뒤 <code>Shift+Enter</code>로 실행해도 된다. 첫 실행 때는 파이썬 실행 환경(Pyodide)을 내려받아 시간이 더 걸린다. 고친 노트북은 자기 브라우저 저장소에만 남는다.</p>
-          <p id="step-note" hidden>노트북의 셀 개수가 원본과 달라 이 단계만 따로 보여 줄 수 없다. 노트북 전체를 보여 주며, ▶ 는 모든 셀을 실행한다.</p>
-        </div>
-      </section>
-    </main>
     <nav class="step-foot" aria-label="이전·다음"><a class="btn prev" href="ch08-1.html">← 1단계</a><a class="btn primary next" href="ch08-3.html">3단계 →</a></nav>
   </div>
 

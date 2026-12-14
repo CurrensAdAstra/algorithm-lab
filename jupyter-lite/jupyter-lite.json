@@ -1,7 +1,8 @@
 {
   "jupyter-lite": {
     "jupyter-config-data": {
-      "appName": "Algorithm Lab"
+      "appName": "Algorithm Lab",
+      "exposeAppInBrowser": true
     }
   }
 }
