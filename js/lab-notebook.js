@@ -118,7 +118,36 @@
     return groups.map(([a, b]) => [a, b - a + 1]);
   }
 
+  async function runStep(app, notebook, cells, start, count) {
+    runAll.disabled = true;
+    try {
+      notebook.deselectAll();
+      for (let index = start; index < start + count; index += 1) {
+        if (!isCode(cells[index])) continue;
+        notebook.activeCellIndex = index;
+        const succeeded = await app.commands.execute("notebook:run-cell");
+        if (succeeded === false) {
+          prefixRan = false;
+          break;
+        }
+      }
+    } catch (error) {
+      prefixRan = false;
+      console.error("Notebook step failed", error);
+    } finally {
+      runAll.disabled = false;
+    }
+  }
+
   function run(ctx, start, count) {
+    const liteApp = ctx.w.jupyterapp;
+    const notebook = liteApp?.shell.currentWidget?.content;
+    if (step && notebook?.widgets?.length === ctx.cells.length) {
+      // Folded cells still belong to the notebook model. Run each required code cell by
+      // index so JupyterLab cannot skip prerequisites when it moves the active selection.
+      void runStep(liteApp, notebook, ctx.cells, start, count);
+      return;
+    }
     activateCell(ctx, ctx.cells[start]);
     // Each press runs the active cell and moves down at once, so the presses go back to back.
     // No timers in between: a throttled or hidden tab would stretch them out.

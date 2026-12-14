@@ -806,7 +806,7 @@ pre.code.excerpt .ln::before { counter-increment: none; content: attr(data-n); }
 #screen_container canvas { image-rendering: pixelated; }
 .terminal-wrap.screen.focused #screen_container { box-shadow: inset 0 0 0 2px var(--mark); }
 
-.example-detail { margin-bottom: 20px; }
+.example-detail { margin: 22px 0; scroll-margin-top: 84px; }
 .example-detail h2 { margin: 0 0 14px; }
 .example-detail-grid {
   display: grid;

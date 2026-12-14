@@ -2,7 +2,7 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-14T06:54:10.083931Z",
+      "created": "2026-12-14T07:00:20.757941Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-14T06:54:10.083931Z",
+  "created": "2026-12-14T07:00:20.756941Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-14T06:54:10.083931Z",
+  "last_modified": "2026-12-14T07:00:20.756941Z",
   "mimetype": null,
   "name": "ch11",
   "path": "ch11",
