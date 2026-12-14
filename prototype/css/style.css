@@ -805,3 +805,20 @@ pre.code.excerpt .ln::before { counter-increment: none; content: attr(data-n); }
 #screen_container > div, #screen_container > div > div { margin: 0; white-space: pre; }
 #screen_container canvas { image-rendering: pixelated; }
 .terminal-wrap.screen.focused #screen_container { box-shadow: inset 0 0 0 2px var(--mark); }
+
+.example-detail { margin-bottom: 20px; }
+.example-detail h2 { margin: 0 0 14px; }
+.example-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  gap: 24px;
+  align-items: start;
+}
+.example-detail dl, .example-detail figure { margin: 0; }
+.example-detail dt { font-weight: 700; }
+.example-detail dd { margin: 4px 0 13px; line-height: 1.6; }
+.example-detail dd:last-child { margin-bottom: 0; }
+.example-detail img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+@media (max-width: 800px) {
+  .example-detail-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
