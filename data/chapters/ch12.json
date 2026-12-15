@@ -112,6 +112,10 @@
   "source": {
    "label": "Robert C. Prim, Shortest Connection Networks and Some Generalizations, 1957",
    "url": "https://doi.org/10.1002/j.1538-7305.1957.tb01515.x"
+  },
+  "illustration": {
+   "src": "img/stories/ch12.webp",
+   "alt": "지도에서 연결망에 새 지점을 잇는 간선을 검토하는 연구자"
   }
  }
 }

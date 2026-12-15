@@ -57,6 +57,10 @@
   "source": {
    "label": "Stuart Lloyd, Least Squares Quantization in PCM, 1982, 저자 주석",
    "url": "https://web.stanford.edu/class/ee398a/handouts/papers/Lloyd%20-%20Least%20Squares%20Q%20in%20PCM.pdf#page=8"
+  },
+  "illustration": {
+   "src": "img/stories/ch22.webp",
+   "alt": "컴퓨터 옆에서 연속 파형과 대표값을 비교하는 연구자"
   }
  }
 }

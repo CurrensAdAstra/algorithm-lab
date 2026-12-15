@@ -57,6 +57,10 @@
   "source": {
    "label": "Richard Karp, ACM 구술 인터뷰",
    "url": "https://amturing.acm.org/pdf/KarpTuringTranscript.pdf#page=16"
+  },
+  "illustration": {
+   "src": "img/stories/ch23.webp",
+   "alt": "종이에 그린 두 그래프의 관계를 검토하는 연구자들"
   }
  }
 }

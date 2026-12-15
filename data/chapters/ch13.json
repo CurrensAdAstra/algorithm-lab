@@ -112,6 +112,10 @@
   "source": {
    "label": "Edsger Dijkstra 구술 인터뷰, Communications of the ACM",
    "url": "https://doi.org/10.1145/1787234.1787249"
+  },
+  "illustration": {
+   "src": "img/stories/ch13.webp",
+   "alt": "암스테르담 카페의 커피 잔과 경로가 표시된 지도"
   }
  }
 }

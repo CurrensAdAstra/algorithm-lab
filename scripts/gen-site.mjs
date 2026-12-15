@@ -245,13 +245,22 @@ function renderExample(c, index) {
 }
 
 function renderStory(story) {
-  const { title, people, body, source } = story;
+  const { title, people, body, source, illustration } = story;
   return `    <aside class="notes narrow person-story" aria-labelledby="story-title">
       <p class="eyebrow">알고리즘을 만든 사람들</p>
       <h2 id="story-title">${esc(title)}</h2>
-      <p class="story-person">${esc(people)}</p>
-      <p>${esc(body)}</p>
-      <p class="story-source"><a href="${esc(source.url)}">${esc(source.label)}</a></p>
+      <div class="story-layout">
+        <figure class="story-illustration">
+          <img src="${esc(illustration.src)}" alt="${esc(illustration.alt)}"
+               width="768" height="512" decoding="async">
+          <figcaption>AI 생성 삽화</figcaption>
+        </figure>
+        <div class="story-copy">
+          <p class="story-person">${esc(people)}</p>
+          <p>${esc(body)}</p>
+          <p class="story-source"><a href="${esc(source.url)}">${esc(source.label)}</a></p>
+        </div>
+      </div>
     </aside>`;
 }
 

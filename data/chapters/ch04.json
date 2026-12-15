@@ -112,6 +112,10 @@
   "source": {
    "label": "Tony Hoare, ACM 구술 인터뷰",
    "url": "https://amturing.acm.org/pdf/HoareTuringTranscript.pdf#page=5"
+  },
+  "illustration": {
+   "src": "img/stories/ch04.webp",
+   "alt": "사전과 분류한 색인 카드를 앞에 둔 모스크바의 연구자"
   }
  }
 }

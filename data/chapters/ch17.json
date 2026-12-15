@@ -57,6 +57,10 @@
   "source": {
    "label": "Harold W. Kuhn, The Hungarian Method for the Assignment Problem, 1955",
    "url": "https://doi.org/10.1002/nav.3800020109"
+  },
+  "illustration": {
+   "src": "img/stories/ch17.webp",
+   "alt": "두 열의 카드를 실로 연결해 배정 관계를 표시하는 연구자"
   }
  }
 }

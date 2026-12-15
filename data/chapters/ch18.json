@@ -59,6 +59,10 @@
   "source": {
    "label": "László A. Bélády, A Study of Replacement Algorithms for a Virtual-Storage Computer, 1966",
    "url": "https://users.informatik.uni-halle.de/~hinnebur/Lehre/Web_DBIIb/uebung3_belady_opt_buffer.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch18.webp",
+   "alt": "메모리에 보관할 페이지를 카드로 비교하는 연구자"
   }
  }
 }

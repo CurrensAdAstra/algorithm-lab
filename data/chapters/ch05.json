@@ -112,6 +112,10 @@
   "source": {
    "label": "Blum 외, Time Bounds for Selection, 1973",
    "url": "https://people.csail.mit.edu/rivest/pubs/BFPRT73.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch05.webp",
+   "alt": "탁자에서 순위 선택을 위해 카드 묶음을 나누는 연구자들"
   }
  }
 }

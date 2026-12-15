@@ -112,6 +112,10 @@
   "source": {
    "label": "Donald Knuth, Von Neumann’s First Computer Program, 1970",
    "url": "https://public.callutheran.edu/~reinhart/CSC521/Week3/KnuthVonNeumann.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch01.webp",
+   "alt": "초기 컴퓨터 옆에서 천공 카드 묶음을 정리하는 연구자"
   }
  }
 }

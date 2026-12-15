@@ -112,6 +112,10 @@
   "source": {
    "label": "Sleator·Tarjan, Self-Adjusting Binary Search Trees, 1985",
    "url": "https://www.cs.cmu.edu/~sleator/papers/Self-Adjusting.htm"
+  },
+  "illustration": {
+   "src": "img/stories/ch09.webp",
+   "alt": "회전 전후의 탐색 트리 스케치를 살펴보는 연구자들"
   }
  }
 }

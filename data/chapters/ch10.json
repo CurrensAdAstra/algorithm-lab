@@ -112,6 +112,10 @@
   "source": {
    "label": "Galler·Fischer, An Improved Equivalence Algorithm, 1964",
    "url": "https://doi.org/10.1145/364099.364331"
+  },
+  "illustration": {
+   "src": "img/stories/ch10.webp",
+   "alt": "두 트리의 연결을 종이에 그려 보는 연구자들"
   }
  }
 }

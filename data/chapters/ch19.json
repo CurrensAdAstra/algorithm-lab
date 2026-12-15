@@ -57,6 +57,10 @@
   "source": {
    "label": "INFORMS, George B. Dantzig 전기",
    "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/Biographical-Profiles/Dantzig-George-B"
+  },
+  "illustration": {
+   "src": "img/stories/ch19.webp",
+   "alt": "제약 조건이 만드는 가능 영역과 꼭짓점을 그리는 연구자"
   }
  }
 }

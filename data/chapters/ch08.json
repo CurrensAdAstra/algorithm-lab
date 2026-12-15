@@ -112,6 +112,10 @@
   "source": {
    "label": "Gary Stix의 허프먼 인터뷰 인용, Discovery of Huffman Codes",
    "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1262/lectures/24-huffman/HuffmanStory.pdf#page=1"
+  },
+  "illustration": {
+   "src": "img/stories/ch08.webp",
+   "alt": "책상에서 부호 트리 스케치를 살펴보는 대학원생"
   }
  }
 }

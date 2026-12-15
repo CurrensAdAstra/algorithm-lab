@@ -111,6 +111,10 @@
   "source": {
    "label": "Ford·Fulkerson, Maximal Flow Through a Network, 1956",
    "url": "https://cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch14.webp",
+   "alt": "수송망 지도에서 여러 갈래의 경로를 비교하는 연구자들"
   }
  }
 }

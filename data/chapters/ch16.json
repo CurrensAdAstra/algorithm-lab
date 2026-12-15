@@ -57,6 +57,10 @@
   "source": {
    "label": "Bayer·McCreight, Organization and Maintenance of Large Ordered Indexes, 1972",
    "url": "https://rtheunissen.github.io/bst/docs/references/1972_bayer_mccreight.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch16.webp",
+   "alt": "디스크 장비 옆에서 인덱스 구조를 살펴보는 연구자들"
   }
  }
 }

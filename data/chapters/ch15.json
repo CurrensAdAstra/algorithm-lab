@@ -57,6 +57,10 @@
   "source": {
    "label": "Bauer·Samelson, Automatic Computing Machines and Method of Operation, 특허 원문",
    "url": "https://patents.google.com/patent/US3047228A/en"
+  },
+  "illustration": {
+   "src": "img/stories/ch15.webp",
+   "alt": "연산자와 숫자를 별개의 카드 더미로 정리하는 연구자들"
   }
  }
 }

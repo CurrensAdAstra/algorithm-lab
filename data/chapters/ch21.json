@@ -57,6 +57,10 @@
   "source": {
    "label": "Manber·Myers, Suffix Arrays: A New Method for On-Line String Searches",
    "url": "https://users.cs.fiu.edu/~giri/teach/6936/S10/SuffixArrays_MyersManber.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch21.webp",
+   "alt": "문자열을 나타낸 종이 띠와 화면을 살펴보는 연구자들"
   }
  }
 }

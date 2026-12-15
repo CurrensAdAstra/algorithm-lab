@@ -112,6 +112,10 @@
   "source": {
    "label": "Guibas·Sedgewick, A Dichromatic Framework for Balanced Trees, 1978",
    "url": "https://sedgewick.io/wp-content/themes/sedgewick/papers/1978Dichromatic.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch06.webp",
+   "alt": "빨강과 검정 노드로 그린 트리를 살펴보는 연구자들"
   }
  }
 }

@@ -112,6 +112,10 @@
   "source": {
    "label": "Richard Durstenfeld, Algorithm 235: Random permutation, 1964",
    "url": "https://doi.org/10.1145/364520.364540"
+  },
+  "illustration": {
+   "src": "img/stories/ch03.webp",
+   "alt": "배열을 나타낸 카드 중 두 장의 위치를 바꾸는 손"
   }
  }
 }

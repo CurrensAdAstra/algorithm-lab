@@ -112,6 +112,10 @@
   "source": {
    "label": "RAND, Operations Research and the RAND Corporation",
    "url": "https://www.rand.org/content/dam/rand/pubs/papers/2016/P7857.pdf#page=4"
+  },
+  "illustration": {
+   "src": "img/stories/ch07.webp",
+   "alt": "칠판에 여러 단계의 선택 경로를 그린 연구자"
   }
  }
 }

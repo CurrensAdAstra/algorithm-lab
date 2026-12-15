@@ -111,6 +111,10 @@
   "source": {
    "label": "Volker Strassen, Gaussian elimination is not optimal, 1969",
    "url": "https://doi.org/10.1007/BF02165411"
+  },
+  "illustration": {
+   "src": "img/stories/ch02.webp",
+   "alt": "칠판에 그린 행렬 블록을 살펴보는 연구자"
   }
  }
 }

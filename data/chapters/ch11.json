@@ -112,6 +112,10 @@
   "source": {
    "label": "Robert Tarjan, 1972년 DFS 논문에 대한 1983년 회고",
    "url": "https://garfield.library.upenn.edu/classics1983/A1983QY47200001.pdf"
+  },
+  "illustration": {
+   "src": "img/stories/ch11.webp",
+   "alt": "미로에서 한 경로를 칠판에 표시한 두 연구자"
   }
  }
 }

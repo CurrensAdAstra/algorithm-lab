@@ -57,6 +57,10 @@
   "source": {
    "label": "IBM Research, Cooley–Tukey FFT 시연 기록",
    "url": "https://research.ibm.com/blog/how-ibm-research-first-demonstrated-the-revolutionary-cooley-tukey-fft"
+  },
+  "illustration": {
+   "src": "img/stories/ch20.webp",
+   "alt": "초기 컴퓨터와 파형을 그린 칠판 앞에서 토론하는 연구자들"
   }
  }
 }
