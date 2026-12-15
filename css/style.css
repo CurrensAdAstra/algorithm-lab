@@ -831,3 +831,23 @@ pre.code.excerpt .ln::before { counter-increment: none; content: attr(data-n); }
 .person-story p { margin: 8px 0; }
 .person-story .story-person { font-weight: 700; }
 .person-story .story-source { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+
+.story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+  gap: 22px;
+  align-items: start;
+  margin-top: 14px;
+}
+.story-illustration { margin: 0; }
+.story-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+.story-illustration figcaption { margin-top: 6px; color: var(--muted); font-size: .8rem; }
+.story-copy p:first-child { margin-top: 0; }
+@media (max-width: 680px) {
+  .story-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+}
